@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thank You ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(135deg,#FFE8F2,#FFF8FB,#F5F9FF);
+
+font-family:'Noto Nastaliq Urdu',serif;
+
+overflow:hidden;
+
+}
+
+.container{
+
+width:90%;
+
+max-width:900px;
+
+background:rgba(255,255,255,.35);
+
+backdrop-filter:blur(18px);
+
+padding:50px;
+
+border-radius:30px;
+
+text-align:center;
+
+box-shadow:0 20px 50px rgba(0,0,0,.15);
+
+animation:fadeIn 2s;
+
+position:relative;
+
+z-index:2;
+
+}
+
+h1{
+
+color:#ff4d88;
+
+font-size:45px;
+
+margin-bottom:30px;
+
+}
+
+p{
+
+font-size:26px;
+
+line-height:2.3;
+
+color:#444;
+
+margin-bottom:25px;
+
+}
+
+.highlight{
+
+color:#ff4d88;
+
+font-weight:bold;
+
+}
+
+.btn{
+
+display:inline-block;
+
+margin-top:30px;
+
+padding:18px 45px;
+
+background:#ff4d88;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-size:22px;
+
+transition:.4s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.08);
+
+background:#ff2f73;
+
+}
+
+.heart{
+
+position:absolute;
+
+font-size:30px;
+
+animation:float 8s linear infinite;
+
+opacity:.5;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120px);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ شکریہ ❤️</h1>
+
+<p>
+
+اگر تم یہاں تک پہنچ گئی ہو...
+
+تو شاید ہمارے درمیان امید ابھی بھی باقی ہے۔
+
+</p>
+
+<p>
+
+تمہیں شاید اندازہ بھی نہیں کہ
+
+<span class="highlight">تم میری زندگی کی اُن چند قیمتی لوگوں میں سے ہو</span>
+
+جنہیں کھونے کا خیال بھی دل کو خاموش کر دیتا ہے۔
+
+</p>
+
+<p>
+
+میں کامل نہیں ہوں...
+
+غلطیاں مجھ سے بھی ہوئیں۔
+
+لیکن ایک بات ہمیشہ سچ رہے گی...
+
+میں نے کبھی ہماری دوستی کو ہلکا نہیں سمجھا۔
+
+</p>
+
+<p>
+
+صرف کچھ دن رہ گے ہیں گنتی کے پھر میں تمھے شاید ہی کبی نظر آ سکو بلکہ بہت دور چلے جانا ہے میں نے سب سے دور ۔۔۔
+</p>
+<p>یقینا تمھارے لیے مجھے بھولنا بہت آسان ہے لیکن میرے لیے نہیں<br> میں دنیا کے  جس بھی کونے میں ہوگی تمھیں ہمیشہ یاد رکھو گی!!!</p>
+<p>
+
+🌸
+
+چلو...
+
+سب گلے شکوے یہی چھوڑ دیتے ہیں۔
+
+اور ایک نئی شروعات کرتے ہیں... کچھ دنوں کی 
+
+صرف ایک مسکراہٹ کے ساتھ۔
+
+❤️
+
+</p>
+
+<a href="tel:+923157884286" class="btn yes">
+
+📞 Call Alina ❤️
+
+</a>
+
+</div>
+
+<script>
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*5+5)+"s";
+
+heart.style.fontSize=(Math.random()*20+18)+"px";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+
+</html>

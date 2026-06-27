@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffd6e8,#d9f4ff,#fff4d6);
+overflow:hidden;
+}
+
+.container{
+width:90%;
+max-width:750px;
+background:rgba(255,255,255,.25);
+backdrop-filter:blur(15px);
+padding:45px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+animation:fadeIn 2s;
+position:relative;
+z-index:2;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:60px;
+color:#ff4d6d;
+margin-bottom:15px;
+}
+
+h2{
+color:#444;
+margin-bottom:20px;
+}
+
+p{
+font-size:18px;
+color:#444;
+line-height:1.8;
+margin-bottom:20px;
+}
+
+button{
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:50px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#ff2f55;
+}
+
+.hidden{
+display:none;
+margin-top:30px;
+animation:fadeIn 1.5s;
+}
+
+.message{
+font-family:'Dancing Script',cursive;
+font-size:34px;
+color:#ff3366;
+}
+
+.small{
+font-size:18px;
+font-family:Poppins;
+margin-top:15px;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+color:#ff4d6d;
+animation:float 8s linear infinite;
+opacity:.6;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.footer{
+margin-top:25px;
+color:#777;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>I'm Sorry ❤️</h1>
+
+<h2>Dear Best Friend</h2>
+
+<p>
+
+Sometimes we hurt the people who matter the most,
+not because we don't love them,
+but because we make mistakes.
+
+</p>
+
+<p>
+
+I know I made one...
+
+Maybe I cannot change what happened,
+but I truly regret every moment that made you sad.
+
+</p>
+
+<p>
+
+Your friendship means more to me than my ego,
+my pride,
+or being right.
+
+I miss our smiles,
+our talks,
+our laughter...
+
+</p>
+
+<button onclick="showMessage()">
+Click Here 💖
+</button>
+
+<div id="msg" class="hidden">
+
+<div class="message">
+Will You Forgive Me? 🥺❤️
+</div>
+
+<p class="small">
+
+I promise to become a better friend,
+because losing you would be one of my biggest regrets.
+
+No matter what,
+you'll always be special to me.
+
+💖 I'm Really Sorry 💖
+
+</p>
+
+</div>
+
+<button>
+    <a href="req.html">Last Message</a>
+</button>
+
+<div class="footer">
+
+Made with ❤️ just for you.
+
+</div>
+
+</div>
+
+<script>
+
+function showMessage(){
+
+document.getElementById("msg").style.display="block";
+
+confettiHearts();
+
+}
+
+function confettiHearts(){
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="❤";
+
+heart.className="heart";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*4+4)+"s";
+
+heart.style.fontSize=(Math.random()*20+20)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

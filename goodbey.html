@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>الوداع 🌸</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffe6f0,#fff5f8,#f8f9ff);
+font-family:'Noto Nastaliq Urdu',serif;
+overflow:hidden;
+
+}
+
+.card{
+
+width:90%;
+max-width:850px;
+
+background:rgba(255,255,255,.35);
+
+backdrop-filter:blur(12px);
+
+padding:50px;
+
+border-radius:25px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+text-align:center;
+
+animation:fadeIn 2s;
+
+}
+
+h1{
+
+font-size:45px;
+
+color:#ff4d88;
+
+margin-bottom:30px;
+
+}
+
+p{
+
+font-size:26px;
+
+line-height:2.4;
+
+color:#444;
+
+}
+
+.end{
+
+margin-top:40px;
+
+font-size:30px;
+
+color:#ff4d88;
+
+}
+
+.heart{
+
+position:absolute;
+
+font-size:30px;
+
+animation:float 8s linear infinite;
+
+opacity:.5;
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120px);
+opacity:0;
+}
+
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🌸 ایک آخری بات 🌸</h1>
+
+<p>
+
+کچھ رشتے ناراضی سے نہیں...<br>
+
+خاموشی سے ختم ہو جاتے ہیں۔<br><br>
+
+اگر میری کسی بات نے تمہیں تکلیف دی،<br>
+
+تو اس کا افسوس ہمیشہ رہے گا۔<br><br>
+
+تمہیں کھونے کا دکھ شاید کبھی ختم نہ ہو،<br>
+
+لیکن تمہاری خوشی کی دعا ہمیشہ میرے ساتھ رہے گی۔<br><br>
+
+ہو سکتا ہے قسمت ہمیں پھر کسی موڑ پر ملا دے...<br>
+
+اور اگر نہ ملا سکے،<br>
+
+تو میری دعاؤں میں تم ہمیشہ رہو گی۔ ❤️
+
+</p>
+
+<div class="end">
+
+اللہ تمہیں ہمیشہ خوش رکھے۔ 🤍<br>
+
+الوداع...
+
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<35;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="🤍";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*5+5)+"s";
+
+heart.style.fontSize=(Math.random()*20+20)+"px";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+
+</html>
